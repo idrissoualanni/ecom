@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kër, objets pour la maison</title>
+<meta name="description" content="Maquette de boutique en ligne : vaisselle, textile, mobilier et lumière pour la maison.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23243a9c'/><path d='M7 16 16 8l9 8v9H7z' fill='%23f6bd2f'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#boutique">Aller aux produits</a>
+<p class="demo">Site de démonstration : aucune commande ni paiement réel.</p>
+
+<header class="top">
+  <a class="logo" href="#accueil">Kër</a>
+  <nav aria-label="Navigation principale">
+    <a href="#boutique">Boutique</a>
+    <a href="#livraison">Livraison</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="cart-btn" id="openCart" type="button">Panier <span id="cartCount">0</span></button>
+</header>
+
+<main>
+  <section class="hero" id="accueil">
+    <div class="hero-text">
+      <h1>De belles choses pour tous les jours.</h1>
+      <p>Bols, paniers, lampes et textiles choisis pour durer, livrés chez vous à Dakar et en régions.</p>
+      <a class="btn light" href="#boutique">Voir la boutique</a>
+    </div>
+    <div class="shelves" id="shelves" aria-label="Sélection de produits"></div>
+  </section>
+
+  <section class="shop" id="boutique">
+    <h2>La boutique</h2>
+    <div class="tools">
+      <div class="filters" id="filters" role="group" aria-label="Filtrer par catégorie"></div>
+      <div class="fields">
+        <label class="sr" for="search">Rechercher un produit</label>
+        <input id="search" type="search" placeholder="Rechercher un produit">
+        <label class="sr" for="sort">Trier les produits</label>
+        <select id="sort">
+          <option value="default">Notre sélection</option>
+          <option value="asc">Prix croissant</option>
+          <option value="desc">Prix décroissant</option>
+        </select>
+      </div>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <ul class="grid" id="grid"></ul>
+    <div class="empty" id="empty" hidden>
+      <p>Aucun produit ne correspond à votre recherche.</p>
+      <button class="btn" id="reset" type="button">Tout afficher</button>
+    </div>
+  </section>
+
+  <section class="info" id="livraison">
+    <h2>Livraison et paiement</h2>
+    <dl>
+      <div><dt>Dakar</dt><dd>2 000 F, sous 48 heures</dd></div>
+      <div><dt>Régions</dt><dd>4 000 F, sous 3 à 5 jours</dd></div>
+      <div><dt>Offerte</dt><dd>Dès 50 000 F d'achat</dd></div>
+      <div><dt>Paiement</dt><dd>Wave, Orange Money ou espèces à la livraison</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer id="contact">
+  <span class="logo">Kër</span>
+  <p>Une question sur un produit ?<br><a href="mailto:bonjour@example.com">bonjour@example.com</a></p>
+  <p>Boutique fictive, maquette de démonstration.</p>
+</footer>
+
+<dialog class="sheet" id="product" aria-labelledby="pName"></dialog>
+
+<dialog class="drawer" id="cart" aria-labelledby="cartTitle">
+  <div class="drawer-head">
+    <h2 id="cartTitle">Votre panier</h2>
+    <button class="close" type="button" data-close aria-label="Fermer le panier">×</button>
+  </div>
+  <div class="drawer-body" id="cartBody"></div>
+</dialog>
+
+<p class="toast" id="toast" role="status"></p>
+<noscript><p class="demo">Activez JavaScript pour afficher les produits.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
