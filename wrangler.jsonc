@@ -1,0 +1,9 @@
+{
+  "name": "ker-boutique",
+  "main": "src/index.js",
+  "compatibility_date": "2026-09-01",
+  "assets": { "directory": "./public" },
+  // DEMO = "1" : bandeau "boutique en préparation" et site non indexé. Passer à "0" pour ouvrir.
+  "vars": { "DEMO": "1" },
+  "d1_databases": [{ "binding": "DB", "database_name": "ker", "database_id": "554a966f-42ab-4379-8b16-232d57759d11", "migrations_dir": "migrations" }]
+}

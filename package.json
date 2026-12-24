@@ -1,0 +1,15 @@
+{
+  "name": "ker-boutique",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "seed:build": "node scripts/build-seed.mjs",
+    "db:local": "wrangler d1 migrations apply ker --local",
+    "db:remote": "wrangler d1 migrations apply ker --remote",
+    "dev": "wrangler dev --port 8787",
+    "test": "node --test test/boutique.test.mjs",
+    "admin": "node scripts/make-admin.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": { "hono": "^4.0.0" }
+}
