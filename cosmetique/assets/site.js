@@ -79,7 +79,7 @@ function carte(p, o = {}) {
 const logo = `<span class="logo-nom">${esc(B.nom)}</span>`;
 const liens = [["boutique.html", "Boutique"], ["boutique.html?rayon=levres", "Lèvres"], ["boutique.html?rayon=soin", "Soin"], ["nuancier.html", "Trouver ma teinte"]];
 function coque() {
-  const ici = location.pathname.split("/").pop() + location.search;
+  const ici = location.pathname.split("/").pop().replace(".html", "") + ".html" + location.search;
   document.body.insertAdjacentHTML("afterbegin", `<a class="saut" href="#contenu">Aller au contenu</a>
   ${B.whatsapp ? "" : `<p class="demo">Boutique de démonstration : produits et prix d'exemple, aucune commande n'est envoyée.</p>`}
   <header class="tete"><button class="rond menu-b" data-ouvre="menu" aria-label="Menu">${ico.menu}</button><a class="logo" href="index.html" aria-label="${esc(B.nom)}, accueil">${logo}</a>
