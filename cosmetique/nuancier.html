@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trouver ma teinte | Sañse</title>
+<meta name="description" content="Trouvez votre teinte de fond de teint en deux réponses, puis les couleurs qui vont avec.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400..700&family=Rozha+One&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<script src="config.js"></script><script src="produits.js"></script><script src="assets/art.js"></script><script src="assets/site.js"></script>
+</head>
+<body>
+<main id="contenu">
+<section class="accord" id="accord"><div class="accord-texte"><h1>Trouver ma teinte</h1>
+<div><label for="prof"><strong>Votre peau, du plus clair au plus foncé</strong></label><input type="range" id="prof" min="0" max="3" step="0.05" value="1.6"><p class="aide">Comparez avec la peau de votre mâchoire, à la lumière du jour.</p></div>
+<fieldset class="choix" id="ton"><legend>Les veines de votre poignet paraissent</legend><label><input type="radio" name="ton" value="froid"><span>Bleues ou violettes</span></label><label><input type="radio" name="ton" value="neutre" checked><span>Difficile à dire</span></label><label><input type="radio" name="ton" value="chaud"><span>Vertes</span></label></fieldset>
+<p class="aide">Les couleurs varient d’un écran à l’autre. En cas de doute entre deux teintes, demandez conseil en boutique.</p></div>
+<div class="peau" id="peau" aria-live="polite"></div></section>
+<section class="section" aria-labelledby="t-va"><div class="tete-section"><div><h2 id="t-va">Avec cette teinte</h2><p>Le fond de teint, la poudre et le blush à la bonne profondeur.</p></div></div><div class="grille" id="assortis"></div></section>
+</main>
+<noscript>Cette boutique a besoin de JavaScript pour afficher les produits et le panier.</noscript>
+<script src="assets/matiere.js"></script><script src="assets/nuancier.js"></script>
+</body>
+</html>

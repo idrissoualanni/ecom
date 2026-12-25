@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sañse, maquillage et soins à Dakar</title>
+<meta name="description" content="Essayez les teintes sur photo, trouvez votre fond de teint et commandez votre maquillage à Dakar.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400..700&family=Rozha+One&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<script src="config.js"></script><script src="produits.js"></script><script src="assets/art.js"></script><script src="assets/site.js"></script>
+</head>
+<body>
+<main id="contenu">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="coupe" clipPathUnits="objectBoundingBox"><path d="M.13 0C-.09.3.23.62.03 1H1V0Z"/></clipPath><clipPath id="coupe-bas" clipPathUnits="objectBoundingBox"><path d="M0 0H1V.95C.7 1.06.35.82 0 .97Z"/></clipPath></svg>
+<section class="vitrine" aria-labelledby="t-vitrine"><div class="vitrine-tete"><h1 id="t-vitrine">Rouges, teints, soins et parfums</h1><div><p>Pensés pour les peaux noires et mates. Livrés à Dakar et en régions, payés à la réception.</p><a class="bouton plein" href="boutique.html">Voir les produits</a></div></div><div class="volets" id="volets"></div></section>
+<section class="section produits-phares" aria-labelledby="t-phares"><div class="tete-section"><h2 id="t-phares">Les produits du moment</h2><a class="bouton" href="boutique.html">Toute la boutique</a></div><div class="grille vedettes" id="phares"></div></section>
+<section class="section" aria-labelledby="t-rayons"><div class="tete-section"><h2 id="t-rayons">Les rayons</h2></div><div class="rayons" id="etagere"></div></section>
+<section class="essai" aria-labelledby="t-essai">
+  <div class="essai-texte">
+    <h2 id="t-essai">Quelle couleur aujourd’hui ?</h2>
+    <p>Choisissez un rouge. Il se pose sur les lèvres de la photo, et la boutique prend sa couleur.</p>
+    <div class="actions"><button class="bouton plein" id="essai-ajout"></button><a class="bouton" href="boutique.html?rayon=levres">Voir tous les rouges</a></div>
+    <div class="rouges" id="rouges" role="radiogroup" aria-label="Teinte du Rouge Velours"></div>
+  </div>
+  <div class="essai-photo"><div class="photo awa" id="photo"><img src="img/portrait-awa.webp" srcset="img/portrait-awa-s.webp 760w, img/portrait-awa.webp 1400w" sizes="(max-width:820px) 100vw, 55vw" alt="Portrait d’une femme noire, le visage posé sur la main" loading="lazy"><canvas id="levres" aria-hidden="true"></canvas></div>
+  <div class="modeles" role="group" aria-label="Changer de portrait"><button data-modele="awa" aria-pressed="true">Peau foncée</button><button data-modele="binta" aria-pressed="false">Peau mate</button></div></div>
+</section>
+<section class="matiere" aria-labelledby="t-matiere">
+  <div class="matiere-texte"><div><h2 id="t-matiere">Étalez pour voir</h2></div><p>Mat, satiné ou brillant : la même couleur ne se comporte pas pareil. Tracez dans l’espace blanc, puis changez le fini.</p>
+  <div class="gouttes" id="gouttes" role="group" aria-label="Couleur"></div>
+  <fieldset class="choix" id="finis"><legend>Fini</legend><label><input type="radio" name="fini" value="mat"><span>Mat</span></label><label><input type="radio" name="fini" value="satin" checked><span>Satiné</span></label><label><input type="radio" name="fini" value="gloss"><span>Brillant</span></label></fieldset>
+  <div><button class="lien-bouton" id="efface">Effacer</button></div></div>
+  <div class="toile"><canvas id="toile" role="img" aria-label="Surface où étaler la couleur avec la souris ou le doigt"></canvas></div>
+</section>
+<section class="look" aria-labelledby="t-look"><div class="look-photo"><img src="img/look-piment.webp" alt="Portrait sur fond rouge : fard à paupières et lèvres rouges, une rose rouge contre la joue" loading="lazy"></div><div class="look-texte"><h2 id="t-look">Rouge partout</h2><p>Une seule couleur sur les lèvres, les joues et les ongles.</p><ul id="look"></ul><button class="bouton" id="look-ajout"></button></div></section>
+<section class="section rituel" aria-labelledby="t-rituel"><figure><img src="img/rituel.webp" alt="Femme en peignoir, serviette sur les cheveux, qui applique un masque devant un miroir" loading="lazy"></figure><div><h2 id="t-rituel">Le soir, trois gestes</h2><ol id="rituel"></ol><button class="bouton plein" id="rituel-ajout"></button></div></section>
+<section class="bande" aria-labelledby="t-teint"><div class="bande-texte"><h2 id="t-teint">Douze teints, zéro masque gris</h2><p>Quatre profondeurs de peau, trois sous-tons pour chacune. Deux réponses suffisent pour trouver la vôtre.</p><a class="bouton" href="nuancier.html">Trouver ma teinte</a></div><div class="colonnes" id="colonnes"></div></section>
+</main>
+<noscript>Cette boutique a besoin de JavaScript pour afficher les produits et le panier.</noscript>
+<script src="assets/levres-data.js"></script><script src="assets/essayage.js"></script><script src="assets/matiere.js"></script><script src="assets/accueil.js"></script>
+</body>
+</html>

@@ -35,3 +35,7 @@ npm run deploy
 Avant d'ouvrir la boutique : remplacez les produits et photos de démonstration par les vôtres, puis passez `DEMO` à `"0"` dans `wrangler.jsonc`. Cela retire le bandeau et autorise les moteurs de recherche.
 
 Frais de livraison et catégories : `src/util.js`. Conception : [docs/conception.md](docs/conception.md). Photos de démonstration : [Pexels](https://www.pexels.com).
+
+## Sañse, boutique de cosmétiques
+
+Un second site, indépendant, se trouve dans [`cosmetique/`](cosmetique/LISEZ-MOI.md).
