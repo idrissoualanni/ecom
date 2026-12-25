@@ -39,3 +39,7 @@ Frais de livraison et catégories : `src/util.js`. Conception : [docs/conception
 ## Sañse, boutique de cosmétiques
 
 Un second site, indépendant, se trouve dans [`cosmetique/`](cosmetique/LISEZ-MOI.md).
+
+## Lekk, restaurant
+
+Un troisième site, indépendant, se trouve dans [`restaurant/`](restaurant/LISEZ-MOI.md).

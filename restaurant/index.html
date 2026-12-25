@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lekk, le meilleur restaurant du monde est à Dakar</title>
+<meta name="description" content="Poisson du jour, grillades et desserts à Dakar. Lisez la carte et réservez votre table.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<script src="config.js"></script><script src="menu.js"></script><script src="assets/site.js"></script><script src="assets/accueil.js"></script>
+</head>
+<body>
+<main id="contenu">
+<section class="table" aria-label="Les plats sur la table">
+<div class="disque" aria-hidden="true"><div id="roue"></div></div>
+<div class="enseigne"><h1>Le meilleur restaurant du monde est à Dakar.</h1><p>C’est nous qui le disons. Venez vérifier.</p>
+<div class="commandes"><div class="fleches"><button id="avant" aria-label="Plat précédent"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg></button><button id="apres" aria-label="Plat suivant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button></div><div id="plat-actif" aria-live="polite"></div></div></div>
+</section>
+<section class="preuve" aria-labelledby="t-preuve"><div class="preuve-photo"><img src="img/pile.webp" alt="Une assiette dressée posée sur une pile d’assiettes blanches, en cuisine" loading="lazy"></div><div class="preuve-texte"><h2 id="t-preuve">Meilleur du monde, ça se mérite chaque soir</h2><ul>
+<li><h3>La mer d’abord</h3><p>Le poisson est choisi le matin au retour des pirogues. S’il n’est pas assez beau, il n’est pas à la carte.</p></li>
+<li><h3><span id="nb-plats"></span> lignes, pas une de plus</h3><p>Une carte courte, pour que chaque plat soit refait cent fois et raté zéro.</p></li>
+<li><h3>Le feu, le vrai</h3><p>Gambas, agneau et daurade passent sur la braise, sous vos yeux.</p></li></ul></div></section>
+<section class="passe" aria-labelledby="t-passe"><div class="passe-tete"><h2 id="t-passe">Ça sort de cuisine</h2><a class="bouton" href="carte.html">Lire toute la carte</a></div><ul id="passe" tabindex="0" aria-label="Plats, à faire défiler"></ul></section>
+<section class="soir" aria-labelledby="t-menu"><div class="soir-texte"><h2 id="t-menu"></h2><p class="menu-prix" id="menu-prix"></p><ol id="menu"></ol><a class="bouton citron" href="reserver.html">Réserver pour ce menu</a></div><img src="img/chef-grand.webp" alt="Un cuisinier penché sur une assiette, vu à travers le passe" loading="lazy"></section>
+<section class="salle" aria-labelledby="t-salle"><img src="img/p-salle.webp" alt="Une table ronde dressée, nappe blanche et lampe allumée" loading="lazy"><div><h2 id="t-salle">Votre table vous attend</h2><p>Dites-nous le jour, l’heure et ce qui vous fait envie. La cuisine s’occupe du reste.</p><a class="bouton" href="reserver.html">Choisir un jour</a></div></section>
+</main>
+<noscript>Ce site a besoin de JavaScript pour afficher la carte et la réservation.</noscript>
+</body>
+</html>
